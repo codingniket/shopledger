@@ -243,6 +243,7 @@ body {
 }
 
 .panel {
+  min-width: 0;
   background: #ffffff;
   border: 1px solid #e2e8f0;
   border-radius: 10px;
@@ -251,6 +252,7 @@ body {
 }
 
 .panel-header {
+  flex-wrap: wrap;
   padding: 16px 20px;
   border-bottom: 1px solid #e2e8f0;
   display: flex;
@@ -662,6 +664,9 @@ body {
 }
 
 .btn-link {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
   background: #eff6ff;
   color: #1d4ed8;
   border: 1px solid #bfdbfe;
@@ -674,6 +679,11 @@ body {
 
 .btn-link:hover {
   background: #dbeafe;
+}
+
+#recon-table td.r,
+#recon-table td:nth-child(2) {
+  white-space: nowrap;
 }
 
 .btn-sm {
